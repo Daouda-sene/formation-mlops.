@@ -1,5 +1,6 @@
+
 def predict():
-    print("Plant disease detection model")
+    print("Plant disease detection model -VERSION TEST")
     print("Prediction in progress...")
 
 predict()
