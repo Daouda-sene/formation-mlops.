@@ -3,3 +3,5 @@ def predict():
     print("Prediction in progress...")
 
 predict()
+def train():
+    print("Training the CAE model")
