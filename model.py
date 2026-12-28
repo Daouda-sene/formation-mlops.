@@ -1,6 +1,5 @@
 def predict():
-    print("Plant disease detection model - VERSION B")
-    print("Prediction in progress...")
+        print("Plant disease detection model - VERSION A et VERSION B")
 
 
 def train():
