@@ -1,0 +1,23 @@
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+
+# Datasets
+dataset/
+data/
+
+# Modèles entraînés
+*.keras
+*.h5
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# Fichiers temporaires
+*.tmp
+
+# Resultats experimentaux
+results/
