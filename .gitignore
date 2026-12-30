@@ -1,0 +1,19 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données
+data/
+
+# Logs
+logs/
+*.log
+
+# Modèles entraînés
+models/
+*.keras
+*.h5
+
+# Variables sensibles
+.env
