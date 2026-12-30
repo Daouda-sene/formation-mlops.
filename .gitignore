@@ -2,12 +2,14 @@
 .venv/
 venv/
 __pycache__/
+*.pyc
 
-# Datasets
+# Données et datasets
 dataset/
 data/
 
 # Modèles entraînés
+models/
 *.keras
 *.h5
 *.pkl
@@ -19,5 +21,8 @@ logs/
 # Fichiers temporaires
 *.tmp
 
-# Resultats experimentaux
+# Résultats expérimentaux
 results/
+
+# Variables sensibles
+.env
